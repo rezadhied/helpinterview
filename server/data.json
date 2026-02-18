@@ -1,0 +1,158 @@
+{
+  "topics": [
+    {
+      "id": "intro",
+      "title": "Self Introduction",
+      "content": "“I’m a Software Engineering graduate with a strong foundation in software development, and system reliability, with early exposure to applied AI.\n\nThroughout my academic and professional experiences, I’ve worked across the entire software lifecycle — from building backend systems and APIs, to implementing automation and quality processes.\n\nMy experience has trained me to think not only about how systems are built, but how they are maintained, and improved over time. I value collaboration, continuous learning, and creating solutions that are both reliable and adaptable over time.\n\nI’m excited about opportunities that allow me to grow in complex, technology-driven environments, where I can continue developing my skills while contributing to meaningful digital transformation.”\n",
+      "categoryId": "leadership"
+    },
+    {
+      "id": "experience-detail",
+      "title": "My Experience in Detail",
+      "content": "“My experience is quite diverse but connected by one theme: building reliable systems.\n\nI’ve worked as a backend developer, machine learning engineer, and software tester. In backend roles, I built APIs using Laravel, Node.js, and Spring Boot. In AI projects, I trained and deployed machine learning models using Python and Flask.\n\nMost recently, as a Software Tester, I focused on system reliability through automated testing, CI pipelines, and close collaboration with developers.\n\nThis combination trained me to think not only about building features, but also about quality, scalability, and long-term system stability.”\n",
+      "categoryId": "leadership"
+    },
+    {
+      "id": "memorable",
+      "title": "Memorable Experience",
+      "content": "“I would say that I have 2 most memorable experiences, it was me working on the OpticScan project, where I was originally assigned to the backend developer role, but then the project manager wants the project to have a main feature using AI and my team has no experience in building AI models. So I step up, I took the responsibility as the machine learning engineer as well as backend developer. The project went well at the end, and the AI model reached around 80% accuracy. \n\nThe second one was me as a laboratory assistant, why was it memorable? Because I was not only carrying out the duties of a laboratory assistant, which mainly involve handling all laboratory needs, but also maintaining good relationships with fellow laboratory assistants, practicum assistants, lecturer and other students to ensure that the quality of the practicum environment on campus is well maintained.\n",
+      "categoryId": "conflict"
+    },
+    {
+      "id": "shaped-me",
+      "title": "Experience That Shaped Me",
+      "content": "“I would say two key experiences shaped me the most as a professional.\n\nThe first was the OpticScan project. I was originally assigned as a backend developer, but when the project required a core AI feature and the team lacked machine learning experience, I stepped up and took responsibility for both the backend and the machine learning development. This experience shaped me because it pushed me out of my comfort zone, forced me to learn independently, and taught me how to take ownership when a team faces a gap in capability. It helped me grow from just executing tasks to taking responsibility for outcomes.\n\nThe second experience was my role as a laboratory assistant. This role shaped me professionally in a different way. I wasn’t only responsible for technical or operational tasks, but also for maintaining relationships with fellow assistants, lecturers, and students. It taught me professionalism, responsibility, communication, and how important trust and collaboration are in creating a healthy working environment.\nThese experiences shaped me into someone who is not only technically driven, but also responsible, adaptable, and people-oriented — someone who understands that being a professional is about both competence and character.”. \n",
+      "categoryId": "leadership"
+    },
+    {
+      "id": "challenge",
+      "title": "Challenge in Experience",
+      "content": "“The situation was during my OpticScan project where I originally assigned as a backend developer, However, the project manager wanted us to add a key AI feature. \n\nSince the team lacked AI expertise, I stepped up to lead both the backend and machine learning development. \n\nSo, I took the initiative to learn new AI skills, balanced both roles and worked closely with the team. \n\nIn the end, the model achieved around 80% accuracy, and we delivered the project successfully.\n",
+      "categoryId": "big-challenge"
+    },
+    {
+      "id": "proud",
+      "title": "Most Proud Experience",
+      "content": "“I’m most proud of building an automated testing system using PHPUnit and GitHub Actions.\n\nIt wasn’t a flashy project, but it created long-term value. It reduced regression bugs, improved development confidence, and made the system more stable.\n\nI’m proud of it because it shows impact, not just technical complexity.”\n",
+      "categoryId": "leadership"
+    },
+    {
+      "id": "failure",
+      "title": "A Failure in My Experience",
+      "content": "“Early in my academic projects, I underestimated the importance of documentation and communication.\n\nI once focused too much on coding and not enough on aligning with team expectations, which caused misunderstandings.\n\nSince then, I’ve learned to clarify requirements early, document decisions, and confirm understanding before execution.\n\nIt made me more mature in how I work with teams.”\n",
+      "categoryId": "conflict"
+    },
+    {
+      "id": "1771341222767",
+      "title": "Solve A Problem But Confusing Information",
+      "content": "\"In one project, the data source I was given was incomplete and inconsistent. \n\nTo tackle this, I mapped out exactly what pieces were missing and worked closely with the team to request a more complete dataset. \n\nWhile I waited, I set up mock data tests so I could still validate key functionality. Once we received the full data, I completed the testing, and we ensured the integration was accurate.\"\n",
+      "categoryId": "teamwork"
+    },
+    {
+      "id": "1771341271941",
+      "title": "Difficult Goal",
+      "content": "\"The difficult goal I faced in my software tester role was that we needed to finalize a key feature so we could present the project to the client as soon as possible. \n\nAs the tester, I took on the responsibility of thoroughly testing the website to ensure the quality was high enough for presentation. \n\nI prioritized critical test cases, coordinated with developers to quickly address issues, and performed daily reviews. \n\nThanks to this focus, we ensured the feature was stable, and we were able to present it on time to the client.\"\n",
+      "categoryId": "big-challenge"
+    },
+    {
+      "id": "1771341288211",
+      "title": "Collaborate With Different People",
+      "content": "\"So, in one of my projects, I collaborated with developers, project owners, and other key stakeholders from different backgrounds. \n\nThe challenge was keeping us all aligned despite differing priorities. I set up weekly check-ins, and we used a shared dashboard in Jira so everyone could see progress. \n\nI also made sure to communicate any issues as soon as they appeared. By staying organized and responsive, we kept everyone on track and delivered the project successfully.\"\n",
+      "categoryId": "teamwork"
+    },
+    {
+      "id": "1771341296098",
+      "title": "Built Positive Relationship",
+      "content": "\"In one of my projects, I worked closely with a product owner who had a different technical background. \n\nI made a point to schedule regular one-on-ones to really understand their goals and concerns. \n\nBy fostering that open communication, I was able to align my testing priorities with their product vision. \n\nAs a result, we delivered a really user-focused feature, and the collaboration was much smoother.\"\n",
+      "categoryId": "teamwork"
+    },
+    {
+      "id": "1771341307166",
+      "title": "Resolve A Conflict Within a Team",
+      "content": "\"In one project, there was a conflict between a backend developer and a front-end developer about the priority of certain features. \n\nThe backend developer was concerned about technical complexity, while the front-end developer argued that the user flow was crucial. \n\nSo, I facilitated a discussion between them, where we outlined the user impact and the technical effort. We agreed on a conclusion: we simplified the front-end design initially, ensuring a smooth user experience, and then we scheduled the backend optimization for a later release. \n\nBy resolving the conflict early, we kept the project on track and delivered a balanced solution.\"\n",
+      "categoryId": "conflict"
+    },
+    {
+      "id": "initiative",
+      "title": "Initiative to Improve Process/Solve Problem",
+      "content": "“During my role as a software tester, the project was already being actively used even though development was still ongoing. The system had to deliver core features early and continue evolving through frequent updates.”\n\n“My responsibility was to ensure system stability and reliability while development was still in progress and changes were happening continuously.”\n\n“I took the initiative to implement automated unit testing early in the development phase. I worked closely with the developers to define key test cases and integrated the tests into a GitHub Actions CI pipeline. This way, every new update or feature was automatically tested during the development cycle.”\n\n“As a result, bugs were detected earlier, releases became more stable, and overall product quality improved. It also helped the team move faster with more confidence because we had automated validation for every update.”\n",
+      "categoryId": "big-challenge"
+    },
+    {
+      "id": "deadlines",
+      "title": "Manage Multiple Deadlines",
+      "content": "“So, the situation was that, early in my role as a lab assistant, I was also a full-stack web developer intern. \n\nI had overlapping deadlines for both my lab responsibilities, and the internship tasks. \n\nMy action was that I prioritized my tasks by creating a daily schedule, breaking down each deliverable, and I communicated early with both my lab supervisors and my internship mentor if I needed adjustments.\n \nAs a result, I delivered all major assignments on time, and I was able to balance both roles without sacrificing quality.”\n",
+      "categoryId": "tight-deadline"
+    },
+    {
+      "id": "adapt-tech",
+      "title": "Quickly Adapt to New Technology",
+      "content": "\"So, during my internship as a backend developer at HUMIC Engineering, I was initially working with Laravel for our APIs. \n\nBut about halfway through, we needed to integrate a machine learning model that ran on a Python Flask service. \n\nI had never worked with Flask before, so I quickly dove into online tutorials, read documentation, and even used ChatGPT to clarify concepts. Within a couple of weeks, I implemented a stable API connection between our Laravel backend and the Flask model. \n\nThe outcome was a seamless integration, and the system was able to provide real-time AI-based predictions. That experience taught me how to adapt quickly and blend different tech effectively.\"\n",
+      "categoryId": "big-challenge"
+    },
+    {
+      "id": "critical-feedback",
+      "title": "Received Critical Feedback",
+      "content": "In my role as a laboratory assistant, I was responsible for two practicum courses. \n\nOne course was particularly challenging for me, and I didn’t give it the attention it needed. \n\nAfter receiving feedback from a fellow assistant, I acknowledged my weakness and took active steps—creating a daily checklist and allocated extra study time to improve my knowledge and involvement. \n\nAs a result, I became more engaged, and my commitment was noticed—I grew more confident in that course, and the students benefited as well.” \n",
+      "categoryId": "teamwork"
+    },
+    {
+      "id": "motivation",
+      "title": "Motivation to Work Here",
+      "content": "“I’m motivated by environments where technology is not just support, but a strategic driver.\n\nHM Sampoerna’s focus on digital transformation, AI, and large-scale systems fits my ambition to grow in complex environments where technology directly impacts operations and business outcomes.\n\nI’m not only looking for a job — I’m looking for a place to grow long-term.”\n",
+      "categoryId": "leadership"
+    },
+    {
+      "id": "employee-type",
+      "title": "Kind of Employee I Am",
+      "content": "“I see myself as a disciplined learner, a reliable team member, and someone who takes responsibility seriously.\n\nI may not always be the most experienced person in the room, but I’m consistent, adaptable, and committed to growth.\n\nI focus on delivering quality work, not just fast work.”\n",
+      "categoryId": "leadership"
+    },
+    {
+      "id": "five-years",
+      "title": "Myself in 5 Years",
+      "content": "“In five years, I see myself as a strong IT professional who understands systems deeply — not just technically, but operationally and strategically.\n\nI want to grow into someone who can design systems, guide decisions, and contribute to large-scale digital transformation initiatives.\n\nI’m not chasing titles — I’m chasing capability and impact.”\n",
+      "categoryId": "leadership"
+    },
+    {
+      "id": "why-me",
+      "title": "Why I Should Be Chosen",
+      "content": "“Because I bring strong fundamentals, learning ability, and the right mindset for a graduate program.\n\nI’m not fixed in one role, I’m not rigid in one technology, and I’m comfortable learning continuously.\n\nI combine technical skills with discipline, responsibility, and collaboration — which I believe is exactly what a long-term IT professional needs.”\n",
+      "categoryId": "leadership"
+    }
+  ],
+  "categories": [
+    {
+      "id": "leadership",
+      "title": "Leadership"
+    },
+    {
+      "id": "conflict",
+      "title": "Conflict"
+    },
+    {
+      "id": "failure",
+      "title": "Failure"
+    },
+    {
+      "id": "big-challenge",
+      "title": "Big Challenge"
+    },
+    {
+      "id": "achievement",
+      "title": "Achievement"
+    },
+    {
+      "id": "teamwork",
+      "title": "Teamwork"
+    },
+    {
+      "id": "tight-deadline",
+      "title": "Tight Deadline"
+    },
+    {
+      "id": "uncategorized",
+      "title": "Uncategorized"
+    }
+  ]
+}
